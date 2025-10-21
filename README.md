@@ -1,0 +1,1 @@
+To run this scripts course I recommend you to install XAMPP and turn on APACHE and MYSQL, you'll need to run this scripts in the htdocs directory that's inside of XAMPP root directory.

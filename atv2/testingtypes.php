@@ -1,6 +1,7 @@
 <?php
 // bool
-echo "<center><h1> Teste de tipos </h1></center>";
+echo "<center><h1> Types test </h1></center>";
+echo "<h2> Scalable types </h2>";
 echo "<h2>Bool</h2>";
 $truetest = True;
 if ($truetest) {
@@ -37,7 +38,7 @@ $b = 1.23456780;
 $epsilon = 0.00001;
 # pode utilizar a função round() para aproximar valores como 1.99999 será igual a 2
 if (abs($a - $b) < $epsilon) {
-    echo "iguais <br>";
+    echo "equal <br>";
 }
  $a = "variable string example";
 echo "<h2>String</h2>";
@@ -61,4 +62,38 @@ echo "</pre>";
 echo "<br>Array interpolation:<br>";
 $array = ["example","car","array"];
 echo "Thats a $array[0] of an $array[2] interpolation";
+
+echo "<h2> Arrays </h2><br>";
+
+$array1 = [1,2,3];
+$array2 = [
+    "example" => "2",
+    "example2" => "1"
+];
+
+echo "Simple array example:<br>";
+print_r($array1);
+echo "<br>Arrays are actually a map, now you'll se an array as a map example: <br>";
+print_r($array2);
+echo "<br>Showing the \"example\" array position: $array2[example]<br>";
+echo "Deconstructing an array:<br>";
+$source_array = ['foo', 'bar', 'baz'];
+
+[$foo, $bar, $baz] = $source_array;
+
+echo $foo, PHP_EOL;    // shows "foo"
+echo $bar, PHP_EOL;    // shows "bar"
+echo $baz, PHP_EOL;    // shows "baz"
+echo "<br>";
+$source_array = [
+    [1, 'John'],
+    [2, 'Jane'],
+];
+foreach ($source_array as [$id, $name]) {
+    echo "{$id}: '{$name}'\n";
+}
+echo "<br>Ignoring elements:<br>";
+[$foo, $bar, $baz] = $source_array;
+[,$bar] = $source_array;
+echo $bar;
 ?>
